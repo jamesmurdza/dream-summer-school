@@ -7,3 +7,5 @@
 
 ![Simba the lion](images/simba.png)
 - 🍁 **Maple** — our new pet
+
+![Maple](images/maple.png)
