@@ -32,3 +32,5 @@
 
 ![Shelly the turtle](images/shelly.jpg)
 - 🍁 **Maple** — our new pet
+
+![Maple](images/maple.png)
